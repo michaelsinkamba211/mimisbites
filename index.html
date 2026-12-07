@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Apply the saved theme BEFORE the page paints (no flash). Light is the default. -->
+  <script>
+    try {
+      var t = localStorage.getItem('mimis-theme'); if (t !== 'dark') t = 'light';
+      document.documentElement.classList.toggle('dark', t === 'dark');
+    } catch (e) { }
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5b02e" />
+  <meta name="application-name" content="Mimi’s Bites" />
+
+  <title>Mimi’s Bites | Crackers, Samosas, Pies, Doughnuts &amp; Platters in Lusaka and Kabwe</title>
+  <meta name="description"
+    content="Fresh, tasty crackers, samosas, meat pies, sausage rolls, doughnuts, mandazi, cakes and event platters in Lusaka and Kabwe, Zambia. Order on WhatsApp with free delivery up to town." />
+  <meta name="keywords"
+    content="Mimi's Bites, crackers Zambia, samosas Lusaka, meat pies Kabwe, sausage rolls, doughnuts, mandazi, fritters, cupcakes, event platters Lusaka, catering Kabwe, snacks delivery Zambia" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Mimi’s Bites" />
+
+  <!--
+    SITE URL: set VITE_SITE_URL in .env.production, e.g.
+      VITE_SITE_URL=https://www.your-domain.com      (no trailing slash)
+    Vite replaces every %VITE_SITE_URL% below at build time. Link previews need ABSOLUTE urls.
+  -->
+  <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+  <!-- Fonts: Fredoka (headings) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Telegram...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mimi’s Bites" />
+  <meta property="og:locale" content="en_ZM" />
+  <meta property="og:url" content="%VITE_SITE_URL%/" />
+  <meta property="og:title" content="Mimi’s Bites | Fresh bites, baked with love" />
+  <meta property="og:description"
+    content="Crackers, samosas, meat pies, doughnuts, cakes and event platters in Lusaka and Kabwe. Order in one tap on WhatsApp." />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+  <meta property="og:image:secure_url" content="%VITE_SITE_URL%/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mimi’s Bites logo surrounded by crackers, samosas, cupcakes and doughnuts" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mimi’s Bites | Fresh bites, baked with love" />
+  <meta name="twitter:description"
+    content="Crackers, samosas, meat pies, doughnuts, cakes and event platters in Lusaka and Kabwe. Order on WhatsApp." />
+  <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Mimi’s Bites logo surrounded by crackers, samosas, cupcakes and doughnuts" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Mimi’s Bites",
+    "description": "Crackers, samosas, meat pies, sausage rolls, doughnuts, mandazi, fritters, cakes and event platters in Lusaka and Kabwe, Zambia.",
+    "url": "%VITE_SITE_URL%/",
+    "image": "%VITE_SITE_URL%/og-image.jpg",
+    "telephone": "+260763537321",
+    "priceRange": "K5 - K1,000",
+    "founder": { "@type": "Person", "name": "Mirriam Phiri" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Lusaka", "addressCountry": "ZM" },
+    "areaServed": [
+      { "@type": "City", "name": "Lusaka" },
+      { "@type": "City", "name": "Kabwe" }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "orders",
+      "telephone": "+260763537321",
+      "availableLanguage": "English"
+    }
+  }
+  </script>
+
+  <!-- Loader colours follow the theme -->
+  <style>
+    #loader { background: #fffaf3; }
+    #boot-msg { color: #6d5d6f; }
+    html.dark #loader { background: #1a0f1c; }
+    html.dark #boot-msg { color: #b9a6b8; }
+  </style>
+  <script type="module" crossorigin src="/assets/index-DG13WlvF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DboEGoCb.css">
+</head>
+
+<body>
+
+  <!-- Loader: shows instantly, before any JavaScript downloads. main.jsx removes #loader once React is ready. -->
+  <div id="loader"
+    style="position:fixed;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9999;font-family:Poppins,system-ui,sans-serif;">
+    <style>
+      @keyframes boot-bounce {
+        0%, 100% { transform: translateY(0) rotate(-2deg) }
+        50% { transform: translateY(-12px) rotate(2deg) }
+      }
+      @keyframes boot-bar {
+        0% { transform: translateX(-100%) }
+        100% { transform: translateX(300%) }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #loader .boot-logo, #loader .boot-bar { animation: none !important; }
+      }
+    </style>
+    <div class="boot-logo"
+      style="display:flex;flex-direction:column;align-items:center;background:#1f1320;border-radius:18px;padding:14px 22px;line-height:1;font-family:Fredoka,Poppins,system-ui,sans-serif;font-weight:700;font-size:34px;letter-spacing:.03em;box-shadow:0 6px 0 rgba(0,0,0,.2);animation:boot-bounce 1.6s ease-in-out infinite;">
+      <span style="color:#fff">MIMI’S</span>
+      <span style="color:#f5b02e;margin-top:-2px">BITES</span>
+    </div>
+    <p id="boot-msg" style="margin:22px 0 0;height:14px;font-size:13px;transition:opacity .25s">Warming up the oven…</p>
+    <div style="margin-top:14px;height:5px;width:140px;overflow:hidden;border-radius:999px;background:rgba(238,108,154,.25)">
+      <div class="boot-bar"
+        style="height:100%;width:33%;border-radius:999px;background:#ee6c9a;animation:boot-bar 1.4s ease-in-out infinite"></div>
+    </div>
+  </div>
+
+  <script>
+    // Rotating loader messages (runs instantly, no framework needed)
+    (function () {
+      var msgs = ["Warming up the oven…", "Frying the mandazi…", "Icing the doughnuts…", "Packing your bites…", "Almost ready…"];
+      var el = document.getElementById("boot-msg");
+      if (!el) return;
+      var i = 0;
+      var timer = setInterval(function () {
+        var loader = document.getElementById("loader");
+        if (!loader || loader.style.display === "none") { clearInterval(timer); return; }
+        el.style.opacity = 0;
+        setTimeout(function () {
+          i = (i + 1) % msgs.length;
+          el.textContent = msgs[i];
+          el.style.opacity = 1;
+        }, 250);
+      }, 1800);
+    })();
+  </script>
+
+  <noscript>
+    <div style="padding:24px;font-family:system-ui,sans-serif;text-align:center">
+      Please enable JavaScript to view this website. To order, call or WhatsApp Mimi’s Bites on +260 763 537 321.
+    </div>
+  </noscript>
+
+  <div id="root"></div>
+
+</body>
+
+</html>
