@@ -1,4 +1,4 @@
-import{j as e,c as i,d,o as c,m as r,C as n,p as m,f as x,F as h,w as o,h as a,q as u,s as p,t as f,u as b,v as g}from"./index-DG13WlvF.js";const j={everyday:g,events:b,institutions:f,retailers:p},v=s=>`Hello Mimi’s Bites! I’d like to order a ${s.name.toLowerCase()} (serves ${s.serves}).
+import{j as e,c as i,d,o as c,m as r,C as n,p as m,f as x,F as h,w as o,h as a,q as u,s as p,t as f,u as b,v as g}from"./index-Cr2K9b95.js";const j={everyday:g,events:b,institutions:f,retailers:p},v=s=>`Hello Mimi’s Bites! I’d like to order a ${s.name.toLowerCase()} (serves ${s.serves}).
 
 Event / occasion:
 Date needed:
